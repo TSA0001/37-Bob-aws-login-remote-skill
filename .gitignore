@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+
+# Local OS/editor files
+.DS_Store
+
+# Runtime scratch files
+tmp/
+*.log
