@@ -5,7 +5,6 @@ IBM Bob からSSH先サーバーで `aws login --remote` を実行し、表示�
 ## 内容
 
 - `.bob/skills/aws-remote-login/SKILL.md`: Bob Skill本体
-- `docs/qiita-article.md`: Qiita投稿用の下書き
 
 ## 使い方
 
